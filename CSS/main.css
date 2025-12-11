@@ -98,7 +98,7 @@ header .container {
   }
   .navbar__title{
    
-    margin-left: -180px;
+    margin-left: -30px;
   }
   /* menu  */
   .navbar__links {
@@ -136,7 +136,7 @@ header .container {
   .navbar__btn{
     font-size: 1rem;
     background-color: var(--green);
-    margin-left: 32px;
+    margin-left: 15px;
   }
 
 
@@ -293,6 +293,41 @@ header .container {
     color: var(--green-l);
     transition: var(--smooth);
   }
+  .banner__avatars .avatar {
+  transition: 0.4s ease;
+  border: 4px solid transparent;
+}
+
+/* Khi HOVER bất kỳ ảnh nào → thêm viền sáng */
+.banner__avatars .avatar:hover {
+  border-color: #5df2b5; /* màu sáng */
+  box-shadow: 0 0 20px #5df2b5;
+}
+
+
+/* -------------------------------
+   LOGIC PHÓNG TO - THU NHỎ
+-----------------------------------*/
+
+/* Khi hover vào 1 avatar thì tất cả avatar khác bị thu nhỏ */
+.banner__avatars:hover .avatar {
+  transform: scale(0.75);
+  opacity: 0.7;
+}
+
+/* Ảnh được hover → phóng to */
+.banner__avatars .small:hover {
+  transform: scale(2);   /* phóng to hơn */
+  opacity: 1;
+  z-index: 3;
+}
+
+/* Ảnh lớn (big) khi hover → phóng to vừa */
+.banner__avatars .big:hover {
+  transform: scale(1.25);  /* phóng to nhẹ hơn small */
+  opacity: 1;
+  z-index: 3;
+}
   @media (min-width: 62em){
     #banner .container {
     display: flex;
@@ -340,6 +375,47 @@ header .container {
     .banner__socials a{
       margin-left: 1px;
     } 
+    /* -------------------------------
+   HIỆU ỨNG PHÓNG TO - THU NHỎ ẢNH
+-----------------------------------*/
+
+/* hiệu ứng chung */
+.banner__avatars .avatar {
+  transition: 0.4s ease;
+  border: 4px solid transparent;
+}
+
+/* Khi HOVER bất kỳ ảnh nào → thêm viền sáng */
+.banner__avatars .avatar:hover {
+  border-color: #5df2b5; /* màu sáng */
+  box-shadow: 0 0 20px #5df2b5;
+}
+
+
+/* -------------------------------
+   LOGIC PHÓNG TO - THU NHỎ
+-----------------------------------*/
+
+/* Khi hover vào 1 avatar thì tất cả avatar khác bị thu nhỏ */
+.banner__avatars:hover .avatar {
+  transform: scale(0.75);
+  opacity: 0.7;
+}
+
+/* Ảnh được hover → phóng to */
+.banner__avatars .small:hover {
+  transform: scale(2);   /* phóng to hơn */
+  opacity: 1;
+  z-index: 3;
+}
+
+/* Ảnh lớn (big) khi hover → phóng to vừa */
+.banner__avatars .big:hover {
+  transform: scale(1.25);  /* phóng to nhẹ hơn small */
+  opacity: 1;
+  z-index: 3;
+}
+
    
   }
   /* things ido  */
@@ -352,7 +428,7 @@ header .container {
 #things h2 {
     text-align: center;
     color: var(--gray);
-    margin-top: 12em;
+    margin-top: 5em;
     margin-bottom: 3em;
     
     
@@ -499,7 +575,7 @@ header .container {
 }
 
 .project__img {
-  width: 100%;
+  width: 200%;
   
   margin: 0 auto;
   border-radius: 12px;
@@ -530,7 +606,7 @@ header .container {
 
   .project__img {
     display: block;
-    width: 150%;                   /* ảnh to hơn */
+    width: 200%;                   /* ảnh to hơn */
     margin-top: -100px;
     transform-origin: top left;    /* phóng to theo hướng trái-trên */
   }
@@ -594,7 +670,7 @@ header .container {
     top:10;
     right :0;
     transform: translateX(10%);
-    width: 70%;
+    width: 65%;
     
   }
   .footer__heading{
